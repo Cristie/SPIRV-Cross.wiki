@@ -1,5 +1,5 @@
 Welcome to the https://github.com/Cristie/SPIRV-Cross[SPIRV-Cross] wiki.
 
-https://www.hub.com/KhronosGroup/SPIRV-Cross/wiki/Reflection-API-user-guide[Reflection-API-user-guide]
+https://github.com/KhronosGroup/SPIRV-Cross/wiki/Reflection-API-user-guide[Reflection-API-user-guide]
 
 Copyright (c) Christine Sindelar. All Rights Reserved
