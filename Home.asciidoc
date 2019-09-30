@@ -1,0 +1,3 @@
+Welcome to the https://github.com/Cristie/SPIRV-Cross[SPIRV-Cross] wiki.
+
+Copyright (c) Christine Sindelar. All Rights Reserved
